@@ -1,0 +1,10 @@
+Python: Python 3.13.18
+AMRFinderPlus software: 4.2.7
+AMRFinderPlus database: 2026-10-29.1
+fastp: fastp 1.4.0
+FastQC: FastQC v0.13.0
+MultiQC: multiqc, version 1.35
+Shovill: shovill 1.4.2
+MLST: mlst 2.35.0
+SRA Toolkit: prefetch : 3.4.1
+QUAST: 5.3.0 (separate quast311 environment, Python 3.11)

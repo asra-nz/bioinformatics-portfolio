@@ -1,0 +1,20 @@
+# Raw sequencing data
+/data/raw/
+/data/subsampled/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+
+# Alignment files
+*.bam
+*.sam
+
+# Assembly output
+/assemblies/
+
+# Temporary files
+.snakemake/
+__pycache__/
+*.pyc
