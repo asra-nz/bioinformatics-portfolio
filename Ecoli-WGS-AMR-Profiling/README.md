@@ -8,7 +8,7 @@
 
 Antimicrobial resistance (AMR) is an important global public health challenge. Whole-genome sequencing (WGS) provides an opportunity to investigate the genetic determinants associated with antimicrobial resistance in bacterial pathogens.
 
-This project presents a comparative WGS-based analysis of **six publicly available *Escherichia coli* isolates from Pakistan**. The workflow integrates sequencing metadata, read quality control, genome assembly, assembly assessment, multilocus sequence typing (MLST), AMR determinant identification, and genotype–phenotype comparison.
+This project presents a comparative WGS-based analysis of **six publicly available *Escherichia coli* isolates from Pakistan**. The workflow integrates sequencing metadata, read quality assessment and trimming, quality-control report aggregation, genome assembly, assembly assessment, multilocus sequence typing (MLST), AMR determinant identification, and genotype–phenotype comparison.
 
 The primary objective was to investigate the distribution of resistance-associated genes and mutations among the selected isolates and examine how these genomic findings relate to their reported antimicrobial susceptibility testing (AST) results.
 
@@ -16,23 +16,23 @@ The primary objective was to investigate the distribution of resistance-associat
 
 ## 📑 Table of Contents
 
-1. [Project Highlights](#-project-highlights)
-2. [Research Objectives](#-research-objectives)
-3. [Dataset and Isolate Selection](#-dataset-and-isolate-selection)
-4. [Bioinformatics Workflow](#-bioinformatics-workflow)
-5. [Results](#-results)
-6. [Visualizations](#-visualizations)
-7. [Project Structure](#-project-structure)
-8. [Tools and Technologies](#-tools-and-technologies)
-9. [Reproducibility](#-reproducibility)
-10. [Limitations](#-limitations)
+1. Project Highlights
+2. Research Objectives
+3. Dataset and Isolate Selection
+4. Bioinformatics Workflow
+5. Results
+6. Visualizations
+7. Project Structure
+8. Tools and Technologies
+9. Reproducibility
+10. Limitations
 
 ---
 
 ## 🎯 Project Highlights
 
 | Analysis | Result |
-|---|---:|
+| --------------------------------------- | ------- |
 | Initial Pakistani candidate isolates | 54 |
 | Selected *E. coli* isolates | 6 |
 | Read pairs analyzed per isolate | 600,000 |
@@ -46,7 +46,7 @@ The primary objective was to investigate the distribution of resistance-associat
 
 ### Key observations
 
-- Six isolates represented six Achtman sequence-type assignments, with two isolates belonging to ST167.
+- Six isolates received six Achtman MLST assignments, representing five distinct sequence types, with two isolates belonging to ST167.
 - AMRFinderPlus identified 79 AMR-associated detections representing 35 distinct genes and mutations.
 - Ec-1010-PK and Ec-1013-PK carried identical sets of 22 AMR-associated determinants.
 - Genomic findings and reported AST phenotypes showed both concordant and discordant examples.
@@ -78,7 +78,7 @@ Public sequencing records and BioSample metadata were processed to identify suit
 ### Selected isolates
 
 | Isolate | SRA Accession | BioSample | Achtman ST |
-|---|---|---|---:|
+| ---------- | ------------- | ------------ | ---------- |
 | Ec-1008-PK | SRR35795462 | SAMN51434424 | 609 |
 | Ec-1010-PK | SRR35795964 | SAMN51434426 | 167 |
 | Ec-1013-PK | SRR35795962 | SAMN51434428 | 167 |
@@ -109,20 +109,24 @@ Selection of six Pakistani isolates
 FASTQ read retrieval
         │
         ▼
-Read quality control
-(FastQC / fastp / MultiQC)
+Read quality assessment and trimming
+             (fastp)
+        │
+        ▼
+Quality-control report aggregation
+             (MultiQC)
         │
         ▼
 Genome assembly
-(Shovill)
+             (MEGAHIT)
         │
         ▼
 Assembly quality assessment
-(QUAST)
+             (QUAST)
         │
         ├─────────────────────┐
         ▼                     ▼
-     MLST              AMR detection
+      MLST              AMR detection
                          (AMRFinderPlus)
         │                     │
         └──────────┬──────────┘
@@ -145,15 +149,16 @@ Sequencing reads were retrieved and processed using the project workflow.
 
 The following tools were used:
 
-- **FastQC:** sequencing read quality assessment.
-- **fastp:** read processing and quality filtering.
-- **MultiQC:** consolidated quality-control reporting.
+- **fastp:** sequencing-read quality assessment, filtering and trimming.
+- **MultiQC:** aggregation and summarization of quality-control reports generated during read processing.
+
+fastp generated HTML and JSON reports, which were subsequently summarized using MultiQC.
 
 ### 3. Genome assembly
 
-Genome assemblies were generated using **Shovill**.
+Genome assemblies were generated using **MEGAHIT**.
 
-The resulting draft assemblies were used for downstream genomic characterization.
+The processed sequencing reads were assembled into contigs for each isolate. The resulting draft assemblies were used for downstream genomic characterization.
 
 ### 4. Assembly quality assessment
 
@@ -179,7 +184,7 @@ All six isolates received perfect scheme matches.
 **AMRFinderPlus** was used to identify acquired antimicrobial resistance genes and known resistance-associated mutations.
 
 | Component | Version |
-|---|---|
+| ---------------------- | ------------ |
 | AMRFinderPlus | 4.2.7 |
 | AMRFinderPlus database | 2026-10-29.1 |
 
@@ -207,7 +212,7 @@ This mapping was descriptive and was not designed or validated as a predictive r
 ### 1. Genome assembly characteristics
 
 | Isolate | Assembly Length (bp) | Contigs | N50 (bp) | GC (%) |
-|---|---:|---:|---:|---:|
+| ---------- | -------------------- | ------- | -------- | ------ |
 | Ec-1008-PK | 4,722,585 | 253 | 56,066 | 50.65 |
 | Ec-1010-PK | 5,179,768 | 230 | 118,765 | 50.73 |
 | Ec-1013-PK | 5,186,432 | 256 | 118,765 | 50.72 |
@@ -222,7 +227,7 @@ Full isolate characteristics are provided in `results/tables/Table1_Isolate_Char
 ### 2. MLST results
 
 | Isolate | Achtman Sequence Type |
-|---|---:|
+| ---------- | --------------------- |
 | Ec-1008-PK | ST609 |
 | Ec-1010-PK | ST167 |
 | Ec-1013-PK | ST167 |
@@ -232,7 +237,7 @@ Full isolate characteristics are provided in `results/tables/Table1_Isolate_Char
 
 Ec-1010-PK and Ec-1013-PK shared ST167 and identical MLST allele profiles. They also carried identical AMRFinderPlus findings.
 
-These observations are consistent with a shared genomic background, but MLST alone cannot establish close genomic relatedness or direct transmission.
+These observations are consistent with a shared sequence-type and AMR profile, but MLST alone cannot establish close genomic relatedness or direct transmission.
 
 ### 3. AMR determinant identification
 
@@ -248,7 +253,7 @@ The five biocide-associated findings were excluded from the antibiotic-resistanc
 #### Distribution across isolates
 
 | Isolate | ST | AMR Detections | Stress Findings |
-|---|---:|---:|---:|
+| ---------- | --- | --------------- | --------------- |
 | Ec-1065-PK | 10 | 1 | 1 |
 | Ec-1008-PK | 609 | 7 | 1 |
 | Ec-1048-PK | 38 | 10 | 0 |
@@ -260,7 +265,7 @@ The five biocide-associated findings were excluded from the antibiotic-resistanc
 #### Major detected AMR-associated determinants
 
 | Functional group | Examples |
-|---|---|
+| ----------------------------------- | ------------------------------------------------------------- |
 | Beta-lactamases and carbapenemase | blaCTX-M-15, blaTEM-1, blaOXA-1, blaNDM-5 |
 | Fluoroquinolone-associated findings | gyrA_S83L, gyrA_D87N, parC_S80I, parC_S57T, parE_S458A, qnrS1 |
 | Aminoglycoside-associated findings | rmtB1, aadA2, aadA5, aph(3'')-Ib, aph(6)-Id |
@@ -289,7 +294,7 @@ Some detected determinants are associated with antibiotic classes outside the 14
 Across the six isolates and 14-antibiotic panel, the 84 AST entries comprised:
 
 | AST category | Number of results |
-|---|---:|
+| ---------------- | ----------------- |
 | Susceptible (S) | 44 |
 | Resistant (R) | 34 |
 | Intermediate (I) | 4 |
@@ -312,7 +317,7 @@ The comparison is descriptive and should not be interpreted as a validated predi
 Selected MIC values and AMRFinderPlus hit-quality information were reviewed to investigate examples where genomic findings and AST phenotypes did not align straightforwardly.
 
 | Isolate | Antibiotic | Phenotype | MIC |
-|---|---|---|---|
+| ---------- | ----------------------------- | ------------ | ----- |
 | Ec-1067-PK | Cefepime | Susceptible | 0.5 |
 | Ec-1067-PK | Ceftazidime | Susceptible | 1 |
 | Ec-1067-PK | Ceftriaxone | Resistant | >64 |
@@ -364,6 +369,7 @@ Ecoli-WGS-AMR-Profiling/
 │   ├── ecoli_candidates_all.csv
 │   ├── ecoli_candidates_filtered.csv
 │   ├── pk_biosample_ids.txt
+│   ├── prj_runinfo.csv
 │   └── samples.tsv
 │
 ├── scripts/
@@ -373,14 +379,29 @@ Ecoli-WGS-AMR-Profiling/
 │   ├── 06_amrfinder.sh
 │   ├── 07a_consolidate_amr.py
 │   ├── 08_table2_amr_elements.py
-│   └── 09_check_mismatches.py
+│   ├── 09_check_mismatches.py
+│   ├── ast_summary.py
+│   ├── check_reads.sh
+│   └── merge_amr_results.py
 │
 ├── results/
 │   ├── amr/
+│   ├── fastp/
 │   ├── figures/
 │   ├── mlst/
+│   ├── multiqc/
 │   ├── quast/
-│   └── tables/
+│   ├── tables/
+│   ├── amr_findings_classified.tsv
+│   ├── amr_findings_master.tsv
+│   ├── amr_presence_absence.tsv
+│   ├── amrfinder_all_hits.csv
+│   ├── discordant_evidence_review.tsv
+│   ├── genotype_phenotype_comparison.csv
+│   ├── pk_ast_summary.csv
+│   ├── pk_candidates_joined.csv
+│   ├── pk_candidates_sorted.csv
+│   └── selected_runinfo.csv
 │
 ├── build_genotype_phenotype_comparison.py
 ├── build_isolate_characteristics_table.py
@@ -393,25 +414,25 @@ Ecoli-WGS-AMR-Profiling/
 └── .gitignore
 ```
 
-Raw sequencing files and assembly directories are excluded from Git.
+Raw sequencing files, processed FASTQ files, genome assemblies and execution logs are excluded from Git.
 
 ## 🛠 Tools and Technologies
 
 | Tool | Application |
-|---|---|
+| -------------------- | ------------------------------------ |
 | Linux / Ubuntu | Computational environment |
 | Conda | Environment and package management |
 | SRA Toolkit | Public sequencing data retrieval |
-| FastQC | Read quality assessment |
-| fastp | Read processing |
+| fastp | Read quality assessment and trimming |
 | MultiQC | Quality-control report aggregation |
-| Shovill | Genome assembly |
+| MEGAHIT | Genome assembly |
 | QUAST | Assembly quality assessment |
 | MLST | Sequence type assignment |
 | AMRFinderPlus | AMR gene and mutation identification |
 | Python | Data processing and analysis |
 | pandas | Tabular data processing |
 | Matplotlib / Seaborn | Data visualization |
+| Git / GitHub | Version control and project sharing |
 
 ## 🔁 Reproducibility
 
