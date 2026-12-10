@@ -1,0 +1,7 @@
+Sample	Passed Filter	Low Quality	Too Many N	Low Complexity	Too Short	Too Long
+Ec-1008-PK	1199956.0	16.0	28.0	nan	0.0	0.0
+Ec-1010-PK	1199968.0	14.0	18.0	nan	0.0	0.0
+Ec-1013-PK	1199736.0	264.0	0.0	nan	0.0	0.0
+Ec-1048-PK	1199804.0	196.0	0.0	nan	0.0	0.0
+Ec-1065-PK	1199972.0	14.0	14.0	nan	0.0	0.0
+Ec-1067-PK	1199978.0	18.0	4.0	nan	0.0	0.0

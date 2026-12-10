@@ -1,0 +1,84 @@
+/home/coding/miniforge3/envs/quast311/bin/quast.py assemblies/Ec-1008-PK.fasta assemblies/Ec-1010-PK.fasta assemblies/Ec-1013-PK.fasta assemblies/Ec-1048-PK.fasta assemblies/Ec-1065-PK.fasta assemblies/Ec-1067-PK.fasta -o results/quast --threads 2 --min-contig 200 --no-icarus
+
+Version: 5.3.0
+
+System information:
+  OS: Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39 (linux_64)
+  Python version: 3.11.18
+  CPUs number: 8
+
+Started: 2026-11-30 18:09:45
+
+Logging to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/quast.log
+
+CWD: /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling
+Main parameters: 
+  MODE: default, threads: 2, min contig length: 200, min alignment length: 65, min alignment IDY: 95.0, \
+  ambiguity: one, min local misassembly length: 200, min extensive misassembly length: 1000
+
+Contigs:
+  Pre-processing...
+  1  assemblies/Ec-1008-PK.fasta ==> Ec-1008-PK
+  2  assemblies/Ec-1010-PK.fasta ==> Ec-1010-PK
+  3  assemblies/Ec-1013-PK.fasta ==> Ec-1013-PK
+  4  assemblies/Ec-1048-PK.fasta ==> Ec-1048-PK
+  5  assemblies/Ec-1065-PK.fasta ==> Ec-1065-PK
+  6  assemblies/Ec-1067-PK.fasta ==> Ec-1067-PK
+
+2026-11-30 18:09:46
+Running Basic statistics processor...
+  Contig files: 
+    1  Ec-1008-PK
+    2  Ec-1010-PK
+    3  Ec-1013-PK
+    4  Ec-1048-PK
+    5  Ec-1065-PK
+    6  Ec-1067-PK
+  Calculating N50 and L50...
+    1  Ec-1008-PK, N50 = 56066, L50 = 24, auN = 75183.3, Total length = 4722585, GC % = 50.65, # N's per 100 kbp =  0.00
+    2  Ec-1010-PK, N50 = 118765, L50 = 13, auN = 140635.1, Total length = 5179768, GC % = 50.73, # N's per 100 kbp =  0.00
+    3  Ec-1013-PK, N50 = 118765, L50 = 13, auN = 145417.5, Total length = 5186432, GC % = 50.72, # N's per 100 kbp =  0.00
+    4  Ec-1048-PK, N50 = 136029, L50 = 15, auN = 132863.5, Total length = 5382442, GC % = 50.48, # N's per 100 kbp =  0.00
+    5  Ec-1065-PK, N50 = 230847, L50 = 8, auN = 215159.6, Total length = 5073216, GC % = 50.69, # N's per 100 kbp =  0.00
+    6  Ec-1067-PK, N50 = 82055, L50 = 18, auN = 100065.3, Total length = 4876324, GC % = 50.77, # N's per 100 kbp =  0.00
+  Drawing Nx plot...
+    saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/basic_stats/Nx_plot.pdf
+  Drawing cumulative plot...
+    saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/basic_stats/cumulative_plot.pdf
+  Drawing GC content plot...
+    saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/basic_stats/GC_content_plot.pdf
+  Drawing Ec-1008-PK GC content plot...
+    saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/basic_stats/Ec-1008-PK_GC_content_plot.pdf
+  Drawing Ec-1010-PK GC content plot...
+    saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/basic_stats/Ec-1010-PK_GC_content_plot.pdf
+  Drawing Ec-1013-PK GC content plot...
+    saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/basic_stats/Ec-1013-PK_GC_content_plot.pdf
+  Drawing Ec-1048-PK GC content plot...
+    saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/basic_stats/Ec-1048-PK_GC_content_plot.pdf
+  Drawing Ec-1065-PK GC content plot...
+    saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/basic_stats/Ec-1065-PK_GC_content_plot.pdf
+  Drawing Ec-1067-PK GC content plot...
+    saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/basic_stats/Ec-1067-PK_GC_content_plot.pdf
+Done.
+
+NOTICE: Genes are not predicted by default. Use --gene-finding or --glimmer option to enable it.
+
+2026-11-30 18:09:49
+Creating large visual summaries...
+This may take a while: press Ctrl-C to skip this step..
+  1 of 1: Creating PDF with all tables and plots...
+Done
+
+2026-11-30 18:09:50
+RESULTS:
+  Text versions of total report are saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/report.txt, report.tsv, and report.tex
+  Text versions of transposed total report are saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/transposed_report.txt, transposed_report.tsv, and transposed_report.tex
+  HTML version (interactive tables and plots) is saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/report.html
+  PDF version (tables and plots) is saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/report.pdf
+  Log is saved to /home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/quast/quast.log
+
+Finished: 2026-11-30 18:09:50
+Elapsed time: 0:00:05.389959
+NOTICEs: 1; WARNINGs: 1; non-fatal ERRORs: 0
+
+Thank you for using QUAST!

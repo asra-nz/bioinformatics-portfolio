@@ -1,20 +1,30 @@
 # Raw sequencing data
-/data/raw/
-/data/subsampled/
+*.sra
 *.fastq
 *.fastq.gz
 *.fq
 *.fq.gz
-*.sra
+
+# Raw and subsampled data directories
+/data/raw/
+/data/subsampled/
+
+# Assembly output
+/assemblies/
 
 # Alignment files
 *.bam
 *.sam
 
-# Assembly output
-/assemblies/
-
-# Temporary files
+# Temporary files and Python cache
 .snakemake/
 __pycache__/
 *.pyc
+
+# Local environments
+bioenv/
+wgs/
+.venv/
+
+# Pipeline execution logs
+/logs/

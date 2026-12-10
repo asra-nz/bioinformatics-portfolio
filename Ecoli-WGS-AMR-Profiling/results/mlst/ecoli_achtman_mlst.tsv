@@ -1,0 +1,7 @@
+FILE	SCHEME	ST	STATUS	SCORE	ALLELES
+assemblies/Ec-1008-PK.fasta	ecoli_achtman_4	609	PERFECT	100	adk(8);fumC(7);gyrB(1);icd(8);mdh(8);purA(7);recA(6)
+assemblies/Ec-1010-PK.fasta	ecoli_achtman_4	167	PERFECT	100	adk(10);fumC(11);gyrB(4);icd(8);mdh(8);purA(13);recA(2)
+assemblies/Ec-1013-PK.fasta	ecoli_achtman_4	167	PERFECT	100	adk(10);fumC(11);gyrB(4);icd(8);mdh(8);purA(13);recA(2)
+assemblies/Ec-1048-PK.fasta	ecoli_achtman_4	38	PERFECT	100	adk(4);fumC(26);gyrB(2);icd(25);mdh(5);purA(5);recA(19)
+assemblies/Ec-1065-PK.fasta	ecoli_achtman_4	10	PERFECT	100	adk(10);fumC(11);gyrB(4);icd(8);mdh(8);purA(8);recA(2)
+assemblies/Ec-1067-PK.fasta	ecoli_achtman_4	773	PERFECT	100	adk(6);fumC(165);gyrB(4);icd(10);mdh(7);purA(8);recA(6)

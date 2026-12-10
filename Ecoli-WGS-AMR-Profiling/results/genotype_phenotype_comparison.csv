@@ -1,0 +1,85 @@
+Isolate,BioSample,Antibiotic,AST_Result,Relevant_Genomic_Findings,Interpretation
+Ec-1008-PK,SAMN51434424,AMP,S,None detected,Susceptible; no mapped finding detected
+Ec-1008-PK,SAMN51434424,CRO,S,None detected,Susceptible; no mapped finding detected
+Ec-1008-PK,SAMN51434424,CAZ,I,None detected,Intermediate without mapped genomic finding
+Ec-1008-PK,SAMN51434424,FEP,S,None detected,Susceptible; no mapped finding detected
+Ec-1008-PK,SAMN51434424,CIP,R,gyrA_D87N; gyrA_S83L; parC_S80I; parE_S458A,Resistance phenotype with relevant genomic finding
+Ec-1008-PK,SAMN51434424,GEN,S,None detected,Susceptible; no mapped finding detected
+Ec-1008-PK,SAMN51434424,TOB,S,None detected,Susceptible; no mapped finding detected
+Ec-1008-PK,SAMN51434424,AMK,S,None detected,Susceptible; no mapped finding detected
+Ec-1008-PK,SAMN51434424,MEM,S,None detected,Susceptible; no mapped finding detected
+Ec-1008-PK,SAMN51434424,IPM,S,None detected,Susceptible; no mapped finding detected
+Ec-1008-PK,SAMN51434424,ETP,S,None detected,Susceptible; no mapped finding detected
+Ec-1008-PK,SAMN51434424,SXT,R,dfrA7; sul1,Resistance phenotype with relevant genomic finding
+Ec-1008-PK,SAMN51434424,TZP,I,None detected,Intermediate without mapped genomic finding
+Ec-1008-PK,SAMN51434424,PMB,S,None detected,Susceptible; no mapped finding detected
+Ec-1010-PK,SAMN51434426,AMP,R,blaTEM-1; blaOXA-1; blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1010-PK,SAMN51434426,CRO,R,blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1010-PK,SAMN51434426,CAZ,R,blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1010-PK,SAMN51434426,FEP,R,blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1010-PK,SAMN51434426,CIP,R,gyrA_D87N; gyrA_S83L; parC_S80I; parE_S458A; aac(6')-Ib-cr5,Resistance phenotype with relevant genomic finding
+Ec-1010-PK,SAMN51434426,GEN,R,rmtB1,Resistance phenotype with relevant genomic finding
+Ec-1010-PK,SAMN51434426,TOB,R,rmtB1,Resistance phenotype with relevant genomic finding
+Ec-1010-PK,SAMN51434426,AMK,R,rmtB1,Resistance phenotype with relevant genomic finding
+Ec-1010-PK,SAMN51434426,MEM,I,blaNDM-5,Intermediate phenotype with relevant genomic finding
+Ec-1010-PK,SAMN51434426,IPM,R,blaNDM-5,Resistance phenotype with relevant genomic finding
+Ec-1010-PK,SAMN51434426,ETP,R,blaNDM-5,Resistance phenotype with relevant genomic finding
+Ec-1010-PK,SAMN51434426,SXT,R,dfrA12; sul1,Resistance phenotype with relevant genomic finding
+Ec-1010-PK,SAMN51434426,TZP,R,blaCTX-M-15; blaTEM-1; blaOXA-1; blaNDM-5,Resistance phenotype with relevant genomic finding
+Ec-1010-PK,SAMN51434426,PMB,S,None detected,Susceptible; no mapped finding detected
+Ec-1013-PK,SAMN51434428,AMP,R,blaTEM-1; blaOXA-1; blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1013-PK,SAMN51434428,CRO,R,blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1013-PK,SAMN51434428,CAZ,R,blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1013-PK,SAMN51434428,FEP,R,blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1013-PK,SAMN51434428,CIP,R,gyrA_D87N; gyrA_S83L; parC_S80I; parE_S458A; aac(6')-Ib-cr5,Resistance phenotype with relevant genomic finding
+Ec-1013-PK,SAMN51434428,GEN,R,rmtB1,Resistance phenotype with relevant genomic finding
+Ec-1013-PK,SAMN51434428,TOB,-,rmtB1,AST result unreported
+Ec-1013-PK,SAMN51434428,AMK,R,rmtB1,Resistance phenotype with relevant genomic finding
+Ec-1013-PK,SAMN51434428,MEM,R,blaNDM-5,Resistance phenotype with relevant genomic finding
+Ec-1013-PK,SAMN51434428,IPM,R,blaNDM-5,Resistance phenotype with relevant genomic finding
+Ec-1013-PK,SAMN51434428,ETP,R,blaNDM-5,Resistance phenotype with relevant genomic finding
+Ec-1013-PK,SAMN51434428,SXT,R,dfrA12; sul1,Resistance phenotype with relevant genomic finding
+Ec-1013-PK,SAMN51434428,TZP,R,blaCTX-M-15; blaTEM-1; blaOXA-1; blaNDM-5,Resistance phenotype with relevant genomic finding
+Ec-1013-PK,SAMN51434428,PMB,S,None detected,Susceptible; no mapped finding detected
+Ec-1048-PK,SAMN51434459,AMP,R,blaTEM-1; blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1048-PK,SAMN51434459,CRO,R,blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1048-PK,SAMN51434459,CAZ,R,blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1048-PK,SAMN51434459,FEP,R,blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1048-PK,SAMN51434459,CIP,I,gyrA_S83L; parC_S57T,Intermediate phenotype with relevant genomic finding
+Ec-1048-PK,SAMN51434459,GEN,S,None detected,Susceptible; no mapped finding detected
+Ec-1048-PK,SAMN51434459,TOB,-,None detected,AST result unreported
+Ec-1048-PK,SAMN51434459,AMK,S,None detected,Susceptible; no mapped finding detected
+Ec-1048-PK,SAMN51434459,MEM,S,None detected,Susceptible; no mapped finding detected
+Ec-1048-PK,SAMN51434459,IPM,S,None detected,Susceptible; no mapped finding detected
+Ec-1048-PK,SAMN51434459,ETP,S,None detected,Susceptible; no mapped finding detected
+Ec-1048-PK,SAMN51434459,SXT,S,sul2,Susceptible phenotype with resistance-associated finding
+Ec-1048-PK,SAMN51434459,TZP,S,blaCTX-M-15; blaTEM-1,Susceptible phenotype with resistance-associated finding
+Ec-1048-PK,SAMN51434459,PMB,S,None detected,Susceptible; no mapped finding detected
+Ec-1065-PK,SAMN51434470,AMP,S,None detected,Susceptible; no mapped finding detected
+Ec-1065-PK,SAMN51434470,CRO,S,None detected,Susceptible; no mapped finding detected
+Ec-1065-PK,SAMN51434470,CAZ,S,None detected,Susceptible; no mapped finding detected
+Ec-1065-PK,SAMN51434470,FEP,S,None detected,Susceptible; no mapped finding detected
+Ec-1065-PK,SAMN51434470,CIP,S,None detected,Susceptible; no mapped finding detected
+Ec-1065-PK,SAMN51434470,GEN,S,None detected,Susceptible; no mapped finding detected
+Ec-1065-PK,SAMN51434470,TOB,S,None detected,Susceptible; no mapped finding detected
+Ec-1065-PK,SAMN51434470,AMK,S,None detected,Susceptible; no mapped finding detected
+Ec-1065-PK,SAMN51434470,MEM,S,None detected,Susceptible; no mapped finding detected
+Ec-1065-PK,SAMN51434470,IPM,S,None detected,Susceptible; no mapped finding detected
+Ec-1065-PK,SAMN51434470,ETP,S,None detected,Susceptible; no mapped finding detected
+Ec-1065-PK,SAMN51434470,SXT,S,dfrA7,Susceptible phenotype with resistance-associated finding
+Ec-1065-PK,SAMN51434470,TZP,S,None detected,Susceptible; no mapped finding detected
+Ec-1065-PK,SAMN51434470,PMB,S,None detected,Susceptible; no mapped finding detected
+Ec-1067-PK,SAMN51434472,AMP,R,blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1067-PK,SAMN51434472,CRO,R,blaCTX-M-15,Resistance phenotype with relevant genomic finding
+Ec-1067-PK,SAMN51434472,CAZ,S,blaCTX-M-15,Susceptible phenotype with resistance-associated finding
+Ec-1067-PK,SAMN51434472,FEP,S,blaCTX-M-15,Susceptible phenotype with resistance-associated finding
+Ec-1067-PK,SAMN51434472,CIP,R,gyrA_D87N; gyrA_S83L; parC_S80I; parE_S458A; qnrS1,Resistance phenotype with relevant genomic finding
+Ec-1067-PK,SAMN51434472,GEN,S,None detected,Susceptible; no mapped finding detected
+Ec-1067-PK,SAMN51434472,TOB,S,None detected,Susceptible; no mapped finding detected
+Ec-1067-PK,SAMN51434472,AMK,S,None detected,Susceptible; no mapped finding detected
+Ec-1067-PK,SAMN51434472,MEM,S,None detected,Susceptible; no mapped finding detected
+Ec-1067-PK,SAMN51434472,IPM,S,None detected,Susceptible; no mapped finding detected
+Ec-1067-PK,SAMN51434472,ETP,S,None detected,Susceptible; no mapped finding detected
+Ec-1067-PK,SAMN51434472,SXT,R,dfrA17; sul1; sul2,Resistance phenotype with relevant genomic finding
+Ec-1067-PK,SAMN51434472,TZP,S,blaCTX-M-15,Susceptible phenotype with resistance-associated finding
+Ec-1067-PK,SAMN51434472,PMB,S,None detected,Susceptible; no mapped finding detected

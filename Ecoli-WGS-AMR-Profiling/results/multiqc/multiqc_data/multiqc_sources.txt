@@ -1,0 +1,7 @@
+Module	Section	Sample Name	Source
+fastp	all_sections	Ec-1008-PK	/home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/fastp/Ec-1008-PK.json
+fastp	all_sections	Ec-1010-PK	/home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/fastp/Ec-1010-PK.json
+fastp	all_sections	Ec-1013-PK	/home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/fastp/Ec-1013-PK.json
+fastp	all_sections	Ec-1048-PK	/home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/fastp/Ec-1048-PK.json
+fastp	all_sections	Ec-1065-PK	/home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/fastp/Ec-1065-PK.json
+fastp	all_sections	Ec-1067-PK	/home/coding/bioinformatics-portfolio/Ecoli-WGS-AMR-Profiling/results/fastp/Ec-1067-PK.json

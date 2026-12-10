@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE DocumentSummarySet>
+<DocumentSummarySet status="OK">
+  <DbBuild>Build261127-2031m.1</DbBuild>
+  <DocumentSummary>
+    <Id>51434447</Id>
+    <Title>One Health Enteric sample from Escherichia coli</Title>
+    <Accession>SAMN51434447</Accession>
+    <Date>2025/12/31</Date>
+    <PublicationDate>2025/12/31</PublicationDate>
+    <ModificationDate>2026/10/13</ModificationDate>
+    <Organization>University of Queensland</Organization>
+    <Taxonomy>562</Taxonomy>
+    <Organism>Escherichia coli</Organism>
+    <SourceSample>BioSample:SAMN51434447</SourceSample>
+    <SampleData>
+      <BioSample access="public" publication_date="2025-12-31T00:00:00.000" last_update="2026-10-13T14:55:29.829" submission_date="2025-09-17T02:28:09.410" id="51434447" accession="SAMN51434447">
+        <Ids>
+          <Id db="BioSample" is_primary="1">SAMN51434447</Id>
+          <Id db_label="Sample name">Ec-1032-PK</Id>
+          <Id db="SRA">SRS26852086</Id>
+        </Ids>
+        <Description>
+          <Title>One Health Enteric sample from Escherichia coli</Title>
+          <Organism taxonomy_id="562" taxonomy_name="Escherichia coli">
+            <OrganismName>Escherichia coli</OrganismName>
+          </Organism>
+          <Comment>
+            <Table class="Antibiogram.1.0">
+              <Caption>Antibiogram</Caption>
+              <Header>
+                <Cell>Antibiotic</Cell>
+                <Cell>Resistance phenotype</Cell>
+                <Cell>Measurement sign</Cell>
+                <Cell>Measurement</Cell>
+                <Cell>Measurement units</Cell>
+                <Cell>Laboratory typing method</Cell>
+                <Cell>Laboratory typing platform</Cell>
+                <Cell>Vendor</Cell>
+                <Cell>Laboratory typing method version or reagent</Cell>
+                <Cell>Testing standard</Cell>
+              </Header>
+              <Body>
+                <Row>
+                  <Cell>amikacin</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>==</Cell>
+                  <Cell>2</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>amoxicillin-clavulanic acid</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>==</Cell>
+                  <Cell>8/2</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>ampicillin</Cell>
+                  <Cell>resistant</Cell>
+                  <Cell>&gt;</Cell>
+                  <Cell>32</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>cefalexin</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>==</Cell>
+                  <Cell>8</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>cefalotin</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>==</Cell>
+                  <Cell>4</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>CLSI</Cell>
+                </Row>
+                <Row>
+                  <Cell>cefepime</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>0.12</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>cefoperazone</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>4</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>CLSI</Cell>
+                </Row>
+                <Row>
+                  <Cell>cefoxitin</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>4</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>CLSI</Cell>
+                </Row>
+                <Row>
+                  <Cell>ceftazidime</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>0.12</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>ceftiofur</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>1</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>CLSI</Cell>
+                </Row>
+                <Row>
+                  <Cell>ceftolozane-tazobactam</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>0.25/4</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>ceftriaxone</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>0.25</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>ciprofloxacin</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>0.06</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>enrofloxacin</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>0.12</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>CLSI</Cell>
+                </Row>
+                <Row>
+                  <Cell>ertapenem</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>0.12</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>florfenicol</Cell>
+                  <Cell>intermediate</Cell>
+                  <Cell>==</Cell>
+                  <Cell>8</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>CLSI</Cell>
+                </Row>
+                <Row>
+                  <Cell>gentamicin</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>1</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>imipenem</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>0.25</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>marbofloxacin</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>0.5</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>CLSI</Cell>
+                </Row>
+                <Row>
+                  <Cell>meropenem</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>0.25</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>neomycin</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>2</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>CLSI</Cell>
+                </Row>
+                <Row>
+                  <Cell>piperacillin-tazobactam</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>4/4</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>polymyxin B</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>==</Cell>
+                  <Cell>0.5</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>CLSI</Cell>
+                </Row>
+                <Row>
+                  <Cell>ticarcillin-clavulanic acid</Cell>
+                  <Cell>susceptible</Cell>
+                  <Cell>&lt;</Cell>
+                  <Cell>8/2</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+                <Row>
+                  <Cell>trimethoprim-sulfamethoxazole</Cell>
+                  <Cell>resistant</Cell>
+                  <Cell>&gt;</Cell>
+                  <Cell>16/304</Cell>
+                  <Cell>mg/L</Cell>
+                  <Cell>MIC</Cell>
+                  <Cell>Vitek</Cell>
+                  <Cell>Biomérieux</Cell>
+                  <Cell>EUCAST</Cell>
+                </Row>
+              </Body>
+            </Table>
+          </Comment>
+        </Description>
+        <Owner>
+          <Name url="https://co-add.org/">University of Queensland</Name>
+          <Contacts>
+            <Contact>
+              <Name>
+                <First>Johannes</First>
+                <Last>Zuegg</Last>
+              </Name>
+            </Contact>
+          </Contacts>
+        </Owner>
+        <Models>
+          <Model>One Health Enteric</Model>
+        </Models>
+        <Package display_name="One Health Enteric; version 1.0">OneHealthEnteric.1.0</Package>
+        <Attributes>
+          <Attribute attribute_name="strain" harmonized_name="strain" display_name="strain">36</Attribute>
+          <Attribute attribute_name="isolate_name_alias" harmonized_name="isolate_name_alias" display_name="isolate name alias">Ec-1032-PK</Attribute>
+          <Attribute attribute_name="collected_by" harmonized_name="collected_by" display_name="collected by">NIBGE (Faisalabad, Pakistan)</Attribute>
+          <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2022-12-31</Attribute>
+          <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Pakistan</Attribute>
+          <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">hospital</Attribute>
+          <Attribute attribute_name="source_type" harmonized_name="source_type" display_name="source type">human</Attribute>
+          <Attribute attribute_name="purpose_of_sampling" harmonized_name="purpose_of_sampling" display_name="purpose of sampling">research</Attribute>
+          <Attribute attribute_name="sequenced_by" harmonized_name="sequenced_by" display_name="sequenced by">University of Queensland (Brisbane, Australia)</Attribute>
+        </Attributes>
+        <Links>
+          <Link type="entrez" target="bioproject" label="PRJNA1322038">1322038</Link>
+        </Links>
+        <Status status="live" when="2025-12-31T00:55:33.640"/>
+      </BioSample>
+    </SampleData>
+    <Identifiers>BioSample: SAMN51434447; Sample name: Ec-1032-PK; SRA: SRS26852086</Identifiers>
+    <Infraspecies>strain: 36</Infraspecies>
+    <Package>One Health Enteric; version 1.0</Package>
+    <SortKey>120261013</SortKey>
+  </DocumentSummary>
+</DocumentSummarySet>

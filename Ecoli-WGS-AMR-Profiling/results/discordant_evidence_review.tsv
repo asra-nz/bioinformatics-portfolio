@@ -1,0 +1,11 @@
+Isolate	Compared_Antibiotic	Element symbol	Element name	Subtype	Class	Subclass	Method	Match_Status	% Coverage of reference	% Identity to reference	Alignment length	Reference sequence length	Closest reference accession	Closest reference name
+Ec-1010-PK	MEM	blaNDM-5	subclass B1 metallo-beta-lactamase NDM-5	AMR	BETA-LACTAM	CARBAPENEM	ALLELEX	ALLELEX	100.0	100.0	270	270	WP_023408309.1	subclass B1 metallo-beta-lactamase NDM-5
+Ec-1048-PK	CIP	parC_S57T	Escherichia quinolone resistant ParC	POINT	QUINOLONE	QUINOLONE	POINTX	POINTX	100.0	99.2	752	752	WP_001281881.1	DNA topoisomerase IV subunit A ParC
+Ec-1048-PK	CIP	gyrA_S83L	Escherichia quinolone resistant GyrA	POINT	QUINOLONE	QUINOLONE	POINTX	POINTX	99.66	98.97	875	878	WP_001281243.1	DNA gyrase subunit A GyrA
+Ec-1048-PK	SXT	sul2	sulfonamide-resistant dihydropteroate synthase Sul2	AMR	SULFONAMIDE	SULFONAMIDE	EXACTX	EXACTX	100.0	100.0	271	271	WP_001043260.1	sulfonamide-resistant dihydropteroate synthase Sul2
+Ec-1048-PK	TZP	blaTEM-1	broad-spectrum class A beta-lactamase TEM-1	AMR	BETA-LACTAM	BETA-LACTAM	ALLELEX	ALLELEX	100.0	100.0	286	286	WP_000027057.1	broad-spectrum class A beta-lactamase TEM-1
+Ec-1048-PK	TZP	blaCTX-M-15	extended-spectrum class A beta-lactamase CTX-M-15	AMR	BETA-LACTAM	CEPHALOSPORIN	ALLELEX	ALLELEX	100.0	100.0	291	291	WP_000239590.1	extended-spectrum class A beta-lactamase CTX-M-15
+Ec-1065-PK	SXT	dfrA7	trimethoprim-resistant dihydrofolate reductase DfrA7	AMR	TRIMETHOPRIM	TRIMETHOPRIM	EXACTX	EXACTX	100.0	100.0	157	157	WP_000703418.1	trimethoprim-resistant dihydrofolate reductase DfrA7
+Ec-1067-PK	CAZ	blaCTX-M-15	extended-spectrum class A beta-lactamase CTX-M-15	AMR	BETA-LACTAM	CEPHALOSPORIN	ALLELEX	ALLELEX	100.0	100.0	291	291	WP_000239590.1	extended-spectrum class A beta-lactamase CTX-M-15
+Ec-1067-PK	FEP	blaCTX-M-15	extended-spectrum class A beta-lactamase CTX-M-15	AMR	BETA-LACTAM	CEPHALOSPORIN	ALLELEX	ALLELEX	100.0	100.0	291	291	WP_000239590.1	extended-spectrum class A beta-lactamase CTX-M-15
+Ec-1067-PK	TZP	blaCTX-M-15	extended-spectrum class A beta-lactamase CTX-M-15	AMR	BETA-LACTAM	CEPHALOSPORIN	ALLELEX	ALLELEX	100.0	100.0	291	291	WP_000239590.1	extended-spectrum class A beta-lactamase CTX-M-15

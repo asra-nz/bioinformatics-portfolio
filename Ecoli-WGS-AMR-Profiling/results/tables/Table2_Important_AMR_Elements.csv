@@ -1,0 +1,36 @@
+Gene_or_Mutation,Biological_Category,Functional_Category,Proposed_Mechanism,Relevant_Antibiotic_Class,Isolates_Detected,Number_of_Isolates,AMRFinderPlus_Match_Status
+aac(6')-Ib-cr5,AMR-associated finding,Drug-modifying enzyme,Acetylation of certain aminoglycosides and fluoroquinolones,Selected aminoglycosides and fluoroquinolones,Ec-1010-PK; Ec-1013-PK,2,ALLELEX
+aadA2,AMR-associated finding,Aminoglycoside-modifying enzyme,Adenylylation of susceptible aminoglycosides,Especially streptomycin and spectinomycin,Ec-1010-PK; Ec-1013-PK,2,EXACTX
+aadA5,AMR-associated finding,Aminoglycoside-modifying enzyme,Adenylylation of susceptible aminoglycosides,Especially streptomycin and spectinomycin,Ec-1067-PK,1,EXACTX
+acrR_V29YfsTer44,Potentially disruptive resistance-associated mutation,Potential regulatory disruption,Frameshift in an AcrAB-TolC efflux regulator; possible altered regulation,Potentially multiple antimicrobial classes; effect not established,Ec-1010-PK; Ec-1013-PK,2,POINTX
+aph(3'')-Ib,AMR-associated finding,Aminoglycoside-modifying enzyme,Phosphorylation of susceptible aminoglycosides,Especially streptomycin,Ec-1048-PK; Ec-1067-PK,2,EXACTX
+aph(6)-Id,AMR-associated finding,Aminoglycoside-modifying enzyme,Phosphorylation of susceptible aminoglycosides,Especially streptomycin,Ec-1048-PK; Ec-1067-PK,2,EXACTX
+blaCTX-M-15,AMR-associated finding,Beta-lactamase,Extended-spectrum beta-lactam hydrolysis,Beta-lactams; especially extended-spectrum cephalosporins,Ec-1010-PK; Ec-1013-PK; Ec-1048-PK; Ec-1067-PK,4,ALLELEX
+blaNDM-5,AMR-associated finding,Carbapenemase,Metallo-beta-lactamase-mediated beta-lactam hydrolysis,"Beta-lactams, including carbapenems",Ec-1010-PK; Ec-1013-PK,2,ALLELEX
+blaOXA-1,AMR-associated finding,Beta-lactamase,Beta-lactam hydrolysis,Beta-lactams,Ec-1010-PK; Ec-1013-PK,2,ALLELEX
+blaTEM-1,AMR-associated finding,Beta-lactamase,Beta-lactam hydrolysis,Beta-lactams; spectrum depends on the enzyme,Ec-1010-PK; Ec-1013-PK; Ec-1048-PK,3,ALLELEX
+ble,AMR-associated finding,Drug-associated resistance protein,Bleomycin resistance-associated mechanism,Bleomycin,Ec-1010-PK; Ec-1013-PK,2,EXACTX
+catA1,AMR-associated finding,Drug-modifying enzyme,Chloramphenicol acetylation,Phenicol antibiotics,Ec-1008-PK,1,EXACTX
+catB3,AMR-associated finding,Drug-modifying enzyme,Potential chloramphenicol acetylation; partial match requires caution,Phenicol antibiotics,Ec-1010-PK; Ec-1013-PK,2,PARTIALX
+cirA_S90YfsTer15,Resistance-associated point mutation,Transporter mutation,Frameshift in an iron-uptake receptor,Potential permeability or uptake-related effects; uncertain,Ec-1010-PK; Ec-1013-PK,2,POINTX
+cyaA_S352T,Resistance-associated point mutation,Regulatory/metabolic mutation,Amino-acid substitution in adenylate cyclase,Resistance relevance requires further validation,Ec-1048-PK; Ec-1067-PK,2,POINTX
+dfrA12,AMR-associated finding,Target replacement,Altered dihydrofolate reductase,Trimethoprim,Ec-1010-PK; Ec-1013-PK,2,EXACTX
+dfrA17,AMR-associated finding,Target replacement,Altered dihydrofolate reductase,Trimethoprim,Ec-1067-PK,1,EXACTX
+dfrA7,AMR-associated finding,Target replacement,Altered dihydrofolate reductase,Trimethoprim,Ec-1008-PK; Ec-1065-PK,2,EXACTX
+erm(B),AMR-associated finding,Ribosomal target modification,23S rRNA methylation,"Macrolides, lincosamides and streptogramin B",Ec-1067-PK,1,BLASTX
+ftsI_N337NYRIN,Resistance-associated point mutation,Penicillin-binding protein mutation,PBP3-associated sequence change,Beta-lactams; functional effect not established,Ec-1010-PK; Ec-1013-PK,2,POINTX
+gyrA_D87N,Resistance-associated point mutation,Target modification,DNA gyrase substitution,Fluoroquinolones,Ec-1008-PK; Ec-1010-PK; Ec-1013-PK; Ec-1067-PK,4,POINTX
+gyrA_S83L,Resistance-associated point mutation,Target modification,DNA gyrase substitution,Fluoroquinolones,Ec-1008-PK; Ec-1010-PK; Ec-1013-PK; Ec-1048-PK; Ec-1067-PK,5,POINTX
+mph(A),AMR-associated finding,Drug-modifying enzyme,Macrolide phosphorylation,Macrolides,Ec-1010-PK; Ec-1013-PK; Ec-1067-PK,3,BLASTX
+mrdA_K572N,Resistance-associated point mutation,Penicillin-binding protein mutation,PBP2-associated amino-acid substitution,Beta-lactams; functional effect not established,Ec-1010-PK; Ec-1013-PK,2,POINTX
+mrx(A),AMR-associated finding,Resistance-associated protein,Associated with macrolide resistance,Macrolides,Ec-1010-PK; Ec-1013-PK; Ec-1067-PK,3,EXACTX
+ompF_Q88Ter,Resistance-associated point mutation,Porin mutation,Premature stop in OmpF; possible reduced outer-membrane permeability,Potentially multiple beta-lactams; effect not established,Ec-1048-PK,1,POINTX
+parC_S57T,Resistance-associated point mutation,Target modification,Topoisomerase IV substitution,Fluoroquinolones; functional significance requires context,Ec-1048-PK,1,POINTX
+parC_S80I,Resistance-associated point mutation,Target modification,Topoisomerase IV substitution,Fluoroquinolones,Ec-1008-PK; Ec-1010-PK; Ec-1013-PK; Ec-1067-PK,4,POINTX
+parE_S458A,Resistance-associated point mutation,Target modification,Topoisomerase IV substitution,Fluoroquinolones,Ec-1008-PK; Ec-1010-PK; Ec-1013-PK; Ec-1067-PK,4,POINTX
+qnrS1,AMR-associated finding,Target protection protein,Protection of DNA gyrase and topoisomerase IV,Fluoroquinolones,Ec-1067-PK,1,ALLELEX
+rmtB1,AMR-associated finding,16S rRNA methyltransferase,Modification of the aminoglycoside target site,Aminoglycosides,Ec-1010-PK; Ec-1013-PK,2,ALLELEX
+sul1,AMR-associated finding,Target replacement,Altered dihydropteroate synthase,Sulfonamides,Ec-1008-PK; Ec-1010-PK; Ec-1013-PK; Ec-1067-PK,4,EXACTX
+sul2,AMR-associated finding,Target replacement,Altered dihydropteroate synthase,Sulfonamides,Ec-1048-PK; Ec-1067-PK,2,EXACTX
+tet(A),AMR-associated finding,Efflux pump,Active tetracycline efflux,Tetracyclines,Ec-1010-PK; Ec-1013-PK; Ec-1067-PK,3,EXACTX
+tet(B),AMR-associated finding,Efflux pump,Active tetracycline efflux,Tetracyclines,Ec-1048-PK,1,EXACTX
