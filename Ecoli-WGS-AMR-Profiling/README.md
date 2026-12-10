@@ -6,38 +6,41 @@
 
 ## 📌 Project Overview
 
-Antimicrobial resistance (AMR) is an important global public health challenge. Whole-genome sequencing (WGS) provides an opportunity to investigate the genetic determinants associated with antimicrobial resistance in bacterial pathogens.
+Antimicrobial resistance (AMR) is an important global public health challenge. Whole-genome sequencing (WGS) provides an opportunity to investigate genetic determinants associated with antimicrobial resistance in bacterial pathogens.
 
-This project presents a comparative WGS-based analysis of **six publicly available *Escherichia coli* isolates from Pakistan**. The workflow integrates sequencing metadata, read quality assessment and trimming, quality-control report aggregation, genome assembly, assembly assessment, multilocus sequence typing (MLST), AMR determinant identification, and genotype–phenotype comparison.
+This project presents a comparative WGS-based analysis of **six publicly available *Escherichia coli* isolates from Pakistan**. The workflow integrates sequencing metadata retrieval, read quality assessment and trimming, quality-control report aggregation, genome assembly, assembly assessment, multilocus sequence typing (MLST), AMR determinant identification, and genotype–phenotype comparison.
 
 The primary objective was to investigate the distribution of resistance-associated genes and mutations among the selected isolates and examine how these genomic findings relate to their reported antimicrobial susceptibility testing (AST) results.
 
 > **Study scope:** This is an exploratory analysis of six selected isolates. The findings describe these isolates and are not intended to estimate AMR prevalence across Pakistan.
 
+---
+
 ## 📑 Table of Contents
 
-1. Project Highlights
-2. Research Objectives
-3. Dataset and Isolate Selection
-4. Bioinformatics Workflow
-5. Results
-6. Visualizations
-7. Project Structure
-8. Tools and Technologies
-9. Reproducibility
-10. Limitations
+1. [Project Highlights](#-project-highlights)
+2. [Research Objectives](#-research-objectives)
+3. [Dataset and Isolate Selection](#-dataset-and-isolate-selection)
+4. [Bioinformatics Workflow](#-bioinformatics-workflow)
+5. [Results](#-results)
+6. [Visualizations](#-visualizations)
+7. [Project Structure](#-project-structure)
+8. [Tools and Technologies](#-tools-and-technologies)
+9. [Reproducibility](#-reproducibility)
+10. [Limitations](#-limitations)
 
 ---
 
 ## 🎯 Project Highlights
 
 | Analysis | Result |
-| --------------------------------------- | ------- |
+|:---|---:|
 | Initial Pakistani candidate isolates | 54 |
 | Selected *E. coli* isolates | 6 |
 | Read pairs analyzed per isolate | 600,000 |
 | Genome assemblies assessed | 6 |
 | MLST assignments | 6 |
+| Distinct Achtman sequence types | 5 |
 | AMRFinderPlus findings | 84 |
 | AMR-associated detections | 79 |
 | Distinct AMR-associated genes/mutations | 35 |
@@ -46,7 +49,8 @@ The primary objective was to investigate the distribution of resistance-associat
 
 ### Key observations
 
-- Six isolates received six Achtman MLST assignments, representing five distinct sequence types, with two isolates belonging to ST167.
+- Six isolates received six perfect Achtman MLST assignments, representing five distinct sequence types.
+- Two isolates, Ec-1010-PK and Ec-1013-PK, belonged to ST167.
 - AMRFinderPlus identified 79 AMR-associated detections representing 35 distinct genes and mutations.
 - Ec-1010-PK and Ec-1013-PK carried identical sets of 22 AMR-associated determinants.
 - Genomic findings and reported AST phenotypes showed both concordant and discordant examples.
@@ -78,7 +82,7 @@ Public sequencing records and BioSample metadata were processed to identify suit
 ### Selected isolates
 
 | Isolate | SRA Accession | BioSample | Achtman ST |
-| ---------- | ------------- | ------------ | ---------- |
+|:---|:---|:---|---:|
 | Ec-1008-PK | SRR35795462 | SAMN51434424 | 609 |
 | Ec-1010-PK | SRR35795964 | SAMN51434426 | 167 |
 | Ec-1013-PK | SRR35795962 | SAMN51434428 | 167 |
@@ -92,7 +96,7 @@ A subset of **600,000 read pairs per isolate** was used in the analysis.
 
 ## ⚙️ Bioinformatics Workflow
 
-The analysis followed a sequence of data retrieval, processing, genomic characterization and comparative interpretation steps.
+The analysis followed a sequence of data retrieval, read processing, genomic characterization, and comparative interpretation steps.
 
 ### Workflow overview
 
@@ -149,7 +153,7 @@ Sequencing reads were retrieved and processed using the project workflow.
 
 The following tools were used:
 
-- **fastp:** sequencing-read quality assessment, filtering and trimming.
+- **fastp:** sequencing-read quality assessment, filtering, and trimming.
 - **MultiQC:** aggregation and summarization of quality-control reports generated during read processing.
 
 fastp generated HTML and JSON reports, which were subsequently summarized using MultiQC.
@@ -184,7 +188,7 @@ All six isolates received perfect scheme matches.
 **AMRFinderPlus** was used to identify acquired antimicrobial resistance genes and known resistance-associated mutations.
 
 | Component | Version |
-| ---------------------- | ------------ |
+|:---|:---|
 | AMRFinderPlus | 4.2.7 |
 | AMRFinderPlus database | 2026-10-29.1 |
 
@@ -199,7 +203,7 @@ Individual isolate findings were consolidated into a master dataset and processe
 
 Genomic findings were compared with reported AST results for a 14-antibiotic panel:
 
-**AMP, CRO, CAZ, FEP, CIP, GEN, TOB, AMK, MEM, IPM, ETP, SXT, TZP and PMB.**
+**AMP, CRO, CAZ, FEP, CIP, GEN, TOB, AMK, MEM, IPM, ETP, SXT, TZP, and PMB.**
 
 A manually curated mapping of selected genomic determinants to relevant antibiotic classes was used to organize the comparison.
 
@@ -212,7 +216,7 @@ This mapping was descriptive and was not designed or validated as a predictive r
 ### 1. Genome assembly characteristics
 
 | Isolate | Assembly Length (bp) | Contigs | N50 (bp) | GC (%) |
-| ---------- | -------------------- | ------- | -------- | ------ |
+|:---|---:|---:|---:|---:|
 | Ec-1008-PK | 4,722,585 | 253 | 56,066 | 50.65 |
 | Ec-1010-PK | 5,179,768 | 230 | 118,765 | 50.73 |
 | Ec-1013-PK | 5,186,432 | 256 | 118,765 | 50.72 |
@@ -227,7 +231,7 @@ Full isolate characteristics are provided in `results/tables/Table1_Isolate_Char
 ### 2. MLST results
 
 | Isolate | Achtman Sequence Type |
-| ---------- | --------------------- |
+|:---|:---|
 | Ec-1008-PK | ST609 |
 | Ec-1010-PK | ST167 |
 | Ec-1013-PK | ST167 |
@@ -253,7 +257,7 @@ The five biocide-associated findings were excluded from the antibiotic-resistanc
 #### Distribution across isolates
 
 | Isolate | ST | AMR Detections | Stress Findings |
-| ---------- | --- | --------------- | --------------- |
+|:---|---:|---:|---:|
 | Ec-1065-PK | 10 | 1 | 1 |
 | Ec-1008-PK | 609 | 7 | 1 |
 | Ec-1048-PK | 38 | 10 | 0 |
@@ -265,7 +269,7 @@ The five biocide-associated findings were excluded from the antibiotic-resistanc
 #### Major detected AMR-associated determinants
 
 | Functional group | Examples |
-| ----------------------------------- | ------------------------------------------------------------- |
+|:---|:---|
 | Beta-lactamases and carbapenemase | blaCTX-M-15, blaTEM-1, blaOXA-1, blaNDM-5 |
 | Fluoroquinolone-associated findings | gyrA_S83L, gyrA_D87N, parC_S80I, parC_S57T, parE_S458A, qnrS1 |
 | Aminoglycoside-associated findings | rmtB1, aadA2, aadA5, aph(3'')-Ib, aph(6)-Id |
@@ -282,7 +286,7 @@ Ec-1010-PK and Ec-1013-PK carried an identical set of 22 AMR-associated determin
 
 - `catB3` was reported as a partial match (`PARTIALX`) and should be treated as tentative.
 - `ble` is associated with bleomycin resistance, not the conventional antibiotics in the AST panel.
-- The potential effects of `acrR_V29YfsTer44`, `ompF_Q88Ter`, `cirA_S90YfsTer15`, `ftsI_N337NYRIN`, `mrdA_K572N` and `cyaA_S352T` require cautious interpretation.
+- The potential effects of `acrR_V29YfsTer44`, `ompF_Q88Ter`, `cirA_S90YfsTer15`, `ftsI_N337NYRIN`, `mrdA_K572N`, and `cyaA_S352T` require cautious interpretation.
 - The presence of a resistance-associated gene or mutation does not independently establish a resistance phenotype.
 
 **Annotation provenance:** The `Functional_Category` and `Proposed_Mechanism` columns in Table 2 are general-knowledge, literature-based annotations added by the project's Python script. They are not direct AMRFinderPlus output fields.
@@ -294,7 +298,7 @@ Some detected determinants are associated with antibiotic classes outside the 14
 Across the six isolates and 14-antibiotic panel, the 84 AST entries comprised:
 
 | AST category | Number of results |
-| ---------------- | ----------------- |
+|:---|---:|
 | Susceptible (S) | 44 |
 | Resistant (R) | 34 |
 | Intermediate (I) | 4 |
@@ -317,7 +321,7 @@ The comparison is descriptive and should not be interpreted as a validated predi
 Selected MIC values and AMRFinderPlus hit-quality information were reviewed to investigate examples where genomic findings and AST phenotypes did not align straightforwardly.
 
 | Isolate | Antibiotic | Phenotype | MIC |
-| ---------- | ----------------------------- | ------------ | ----- |
+|:---|:---|:---|---:|
 | Ec-1067-PK | Cefepime | Susceptible | 0.5 |
 | Ec-1067-PK | Ceftazidime | Susceptible | 1 |
 | Ec-1067-PK | Ceftriaxone | Resistant | >64 |
@@ -327,9 +331,9 @@ Selected MIC values and AMRFinderPlus hit-quality information were reviewed to i
 | Ec-1010-PK | Meropenem | Intermediate | 8 |
 | Ec-1013-PK | Meropenem | Resistant | >16 |
 
-Selected genomic hits, including blaCTX-M-15, blaNDM-5, sul2 and dfrA7, showed high reported sequence coverage and identity.
+Selected genomic hits, including blaCTX-M-15, blaNDM-5, sul2, and dfrA7, showed high reported sequence coverage and identity.
 
-High sequence identity and coverage support a sequence match, but do not demonstrate gene expression, functionality or clinical resistance. MIC interpretation also depends on the applicable testing and breakpoint standards.
+High sequence identity and coverage support a sequence match, but do not demonstrate gene expression, functionality, or clinical resistance. MIC interpretation also depends on the applicable testing and breakpoint standards.
 
 ---
 
@@ -414,12 +418,14 @@ Ecoli-WGS-AMR-Profiling/
 └── .gitignore
 ```
 
-Raw sequencing files, processed FASTQ files, genome assemblies and execution logs are excluded from Git.
+Raw sequencing files, processed FASTQ files, genome assemblies, and execution logs are excluded from Git.
+
+---
 
 ## 🛠 Tools and Technologies
 
 | Tool | Application |
-| -------------------- | ------------------------------------ |
+|:---|:---|
 | Linux / Ubuntu | Computational environment |
 | Conda | Environment and package management |
 | SRA Toolkit | Public sequencing data retrieval |
@@ -434,20 +440,24 @@ Raw sequencing files, processed FASTQ files, genome assemblies and execution log
 | Matplotlib / Seaborn | Data visualization |
 | Git / GitHub | Version control and project sharing |
 
+---
+
 ## 🔁 Reproducibility
 
 The analysis was conducted in an Ubuntu environment using a Conda-based bioinformatics setup.
 
-The repository contains the analysis scripts, processed summary data, tables and figures used to document the project.
+The repository contains the analysis scripts, processed summary data, tables, and figures used to document the project.
 
 Raw sequencing files and assembled genomes are not included. The SRA and BioSample accessions provided above can be used to locate the corresponding public records.
 
 AMRFinderPlus version and database information are documented in the methods section.
 
+---
+
 ## ⚠️ Limitations
 
 1. The final analysis includes only six isolates and cannot represent the wider population of Pakistani *E. coli*.
-2. Draft genome assemblies may not resolve all genomic regions, plasmids or mobile genetic elements.
+2. Draft genome assemblies may not resolve all genomic regions, plasmids, or mobile genetic elements.
 3. AMRFinderPlus identifies curated resistance-associated genes and mutations, but detection alone does not establish expression or phenotypic resistance.
 4. Functional mechanism descriptions in Table 2 are literature-based annotations added during post-processing.
 5. The genotype–phenotype comparison uses a manually curated mapping and is not a validated predictive model.
