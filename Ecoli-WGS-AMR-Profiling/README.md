@@ -1,29 +1,28 @@
 # 🧬 Genomic Characterization and Antimicrobial Resistance Profiling of Six Pakistani *E. coli* Isolates
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Field-Bioinformatics-2563EB?style=for-the-badge](https://img.shields.io/badge/Field-Bioinformatics-2563EB?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Antimicrobial_Resistance-DC2626?style=for-the-badge](https://img.shields.io/badge/Focus-Antimicrobial_Resistance-DC2626?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Approach-Whole_Genome_Sequencing-0D9488?style=for-the-badge](https://img.shields.io/badge/Approach-Whole_Genome_Sequencing-0D9488?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Organism-Escherichia_coli-7C3AED?style=for-the-badge](https://img.shields.io/badge/Organism-Escherichia_coli-7C3AED?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/BIOINFORMATICS-2563EB?style=for-the-badge](https://img.shields.io/badge/BIOINFORMATICS-2563EB?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/ANTIMICROBIAL_RESISTANCE-DC2626?style=for-the-badge](https://img.shields.io/badge/ANTIMICROBIAL_RESISTANCE-DC2626?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/WHOLE_GENOME_SEQUENCING-0D9488?style=for-the-badge](https://img.shields.io/badge/WHOLE_GENOME_SEQUENCING-0D9488?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/ESCHERICHIA_COLI-7C3AED?style=for-the-badge](https://img.shields.io/badge/ESCHERICHIA_COLI-7C3AED?style=for-the-badge)" />
 \</p>
 
 \<p align="center">
-&#x20; \<a href="[https://www.python.org/](https://www.python.org/)">\<img src="[https://img.shields.io/badge/Python-3.13.18-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.13.18-3776AB?style=flat-square\&logo=python\&logoColor=white)" />\</a>
-&#x20; \<a href="[https://github.com/OpenGene/fastp](https://github.com/OpenGene/fastp)">\<img src="[https://img.shields.io/badge/fastp-1.4.0-4C8CBF?style=flat-square](https://img.shields.io/badge/fastp-1.4.0-4C8CBF?style=flat-square)" />\</a>
-&#x20; \<a href="[https://multiqc.info/](https://multiqc.info/)">\<img src="[https://img.shields.io/badge/MultiQC-1.35-6A5ACD?style=flat-square](https://img.shields.io/badge/MultiQC-1.35-6A5ACD?style=flat-square)" />\</a>
-&#x20; \<a href="[https://github.com/voutcn/megahit](https://github.com/voutcn/megahit)">\<img src="[https://img.shields.io/badge/MEGAHIT-1.2.9-00897B?style=flat-square](https://img.shields.io/badge/MEGAHIT-1.2.9-00897B?style=flat-square)" />\</a>
-&#x20; \<a href="[https://quast.sourceforge.net/](https://quast.sourceforge.net/)">\<img src="[https://img.shields.io/badge/QUAST-5.3.0-43A047?style=flat-square](https://img.shields.io/badge/QUAST-5.3.0-43A047?style=flat-square)" />\</a>
-&#x20; \<a href="[https://github.com/tseemann/mlst](https://github.com/tseemann/mlst)">\<img src="[https://img.shields.io/badge/MLST-2.35.0-795548?style=flat-square](https://img.shields.io/badge/MLST-2.35.0-795548?style=flat-square)" />\</a>
-&#x20; \<a href="[https://github.com/ncbi/amr](https://github.com/ncbi/amr)">\<img src="[https://img.shields.io/badge/AMRFinderPlus-4.2.7-C62828?style=flat-square](https://img.shields.io/badge/AMRFinderPlus-4.2.7-C62828?style=flat-square)" />\</a>
-&#x20; \<a href="[https://www.ncbi.nlm.nih.gov/](https://www.ncbi.nlm.nih.gov/)">\<img src="[https://img.shields.io/badge/NCBI-Public_Data-2E7D32?style=flat-square](https://img.shields.io/badge/NCBI-Public_Data-2E7D32?style=flat-square)" />\</a>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3.13.18-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.13.18-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/fastp-1.4.0-4C8CBF?style=flat-square](https://img.shields.io/badge/fastp-1.4.0-4C8CBF?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/MultiQC-1.35-6A5ACD?style=flat-square](https://img.shields.io/badge/MultiQC-1.35-6A5ACD?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/MEGAHIT-1.2.9-00897B?style=flat-square](https://img.shields.io/badge/MEGAHIT-1.2.9-00897B?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/QUAST-5.3.0-43A047?style=flat-square](https://img.shields.io/badge/QUAST-5.3.0-43A047?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/MLST-2.35.0-795548?style=flat-square](https://img.shields.io/badge/MLST-2.35.0-795548?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/AMRFinderPlus-4.2.7-C62828?style=flat-square](https://img.shields.io/badge/AMRFinderPlus-4.2.7-C62828?style=flat-square)" />
 \</p>
 
 \<p align="center">
 &#x20; \<a href="[https://github.com/asra-nz/bioinformatics-portfolio](https://github.com/asra-nz/bioinformatics-portfolio)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/Portfolio-GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Portfolio-GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
 &#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Analysis-Exploratory-0891B2?style=flat-square](https://img.shields.io/badge/Analysis-Exploratory-0891B2?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Data-Publicly_Available-16A34A?style=flat-square](https://img.shields.io/badge/Data-Publicly_Available-16A34A?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Data-NCBI_Public_Datasets-2E7D32?style=flat-square](https://img.shields.io/badge/Data-NCBI_Public_Datasets-2E7D32?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Study-Exploratory_Analysis-0891B2?style=flat-square](https://img.shields.io/badge/Study-Exploratory_Analysis-0891B2?style=flat-square)" />
 \</p>
 
 ---
@@ -41,11 +40,11 @@ This project presents a WGS-based analysis of six publicly available *Escherichi
 ## 📌 Project at a Glance
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Isolates-6-2563EB?style=for-the-badge](https://img.shields.io/badge/Isolates-6-2563EB?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Genome_Assemblies-6-0D9488?style=for-the-badge](https://img.shields.io/badge/Genome_Assemblies-6-0D9488?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Sequence_Types-5-7C3AED?style=for-the-badge](https://img.shields.io/badge/Sequence_Types-5-7C3AED?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/AST_Antibiotics-14-DC2626?style=for-the-badge](https://img.shields.io/badge/AST_Antibiotics-14-DC2626?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/AMR_Findings-79-F59E0B?style=for-the-badge](https://img.shields.io/badge/AMR_Findings-79-F59E0B?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/ISOLATES-6-2563EB?style=for-the-badge](https://img.shields.io/badge/ISOLATES-6-2563EB?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/GENOME_ASSEMBLIES-6-0D9488?style=for-the-badge](https://img.shields.io/badge/GENOME_ASSEMBLIES-6-0D9488?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/SEQUENCE_TYPES-5-7C3AED?style=for-the-badge](https://img.shields.io/badge/SEQUENCE_TYPES-5-7C3AED?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/AST_ANTIBIOTICS-14-DC2626?style=for-the-badge](https://img.shields.io/badge/AST_ANTIBIOTICS-14-DC2626?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/AMR_DETECTIONS-79-F59E0B?style=for-the-badge](https://img.shields.io/badge/AMR_DETECTIONS-79-F59E0B?style=for-the-badge)" />
 \</p>
 
 | Project component   | Summary                                               |
@@ -265,8 +264,7 @@ The SRA and BioSample accessions listed above provide access to the correspondin
 Ecoli-WGS-AMR-Profiling/
 │
 ├── data/
-│   ├── biosample_xml/
-│   └── metadata and candidate datasets
+│   └── biosample_xml/
 │
 ├── scripts/
 │   ├── 02_fetch_biosample_xml.sh
@@ -276,15 +274,12 @@ Ecoli-WGS-AMR-Profiling/
 │   ├── 07a_consolidate_amr.py
 │   ├── 08_table2_amr_elements.py
 │   ├── 09_check_mismatches.py
-│   └── supporting scripts
+│   ├── ast_summary.py
+│   ├── check_reads.sh
+│   └── merge_amr_results.py
 │
 ├── results/
-│   ├── amr/
-│   ├── fastp/
 │   ├── figures/
-│   ├── mlst/
-│   ├── multiqc/
-│   ├── quast/
 │   └── tables/
 │
 ├── build_genotype_phenotype_comparison.py
@@ -324,15 +319,14 @@ The source study describes sequencing performed at the Australian Genome Researc
 
 **Bioinformatics Portfolio Project**
 
-\<p>   \<a href="[https://github.com/asra-nz](https://github.com/asra-nz)">     \<img src="[https://img.shields.io/badge/GitHub-asra--nz-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-asra--nz-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://github.com/asra-nz/bioinformatics-portfolio](https://github.com/asra-nz/bioinformatics-portfolio)">     \<img src="[https://img.shields.io/badge/Portfolio-Bioinformatics-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Portfolio-Bioinformatics-2563EB?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/asra-nz](https://github.com/asra-nz)">     \<img src="[https://img.shields.io/badge/GitHub-asra--nz-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-asra--nz-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://github.com/asra-nz/bioinformatics-portfolio](https://github.com/asra-nz/bioinformatics-portfolio)">     \<img src="[https://img.shields.io/badge/Portfolio-Bioinformatics-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Portfolio-Bioinformatics-2563EB?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
 **Research Interests**
 
-\<p>
+\<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/Microbial_Genomics-0D9488?style=flat-square](https://img.shields.io/badge/Microbial_Genomics-0D9488?style=flat-square)" />
 &#x20; \<img src="[https://img.shields.io/badge/Antimicrobial_Resistance-DC2626?style=flat-square](https://img.shields.io/badge/Antimicrobial_Resistance-DC2626?style=flat-square)" />
 &#x20; \<img src="[https://img.shields.io/badge/Whole_Genome_Sequencing-2563EB?style=flat-square](https://img.shields.io/badge/Whole_Genome_Sequencing-2563EB?style=flat-square)" />
 &#x20; \<img src="[https://img.shields.io/badge/Computational_Biology-7C3AED?style=flat-square](https://img.shields.io/badge/Computational_Biology-7C3AED?style=flat-square)" />
 &#x20; \<img src="[https://img.shields.io/badge/NGS_Analysis-0891B2?style=flat-square](https://img.shields.io/badge/NGS_Analysis-0891B2?style=flat-square)" />
 \</p>
-
