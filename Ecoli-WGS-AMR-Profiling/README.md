@@ -560,4 +560,4 @@ This repository is an independent reanalysis of six publicly available isolates.
 
 **Bioinformatics portfolio project**
 
-Focus areas: Microbial genomics · Antimicrobial resistance · Whole-genome sequencing · Computational biology
+<p align="center">   <img src="https://img.shields.io/badge/Microbial_Genomics-0D9488?style=flat-square" />   <img src="https://img.shields.io/badge/Antimicrobial_Resistance-DC2626?style=flat-square" />   <img src="https://img.shields.io/badge/Whole_Genome_Sequencing-2563EB?style=flat-square" />   <img src="https://img.shields.io/badge/Computational_Biology-7C3AED?style=flat-square" />   <img src="https://img.shields.io/badge/NGS_Analysis-0891B2?style=flat-square" /> </p>
