@@ -1,3 +1,3 @@
-Ecoli-WGS-AMR-Profiling/results/fastp/*.html linguist-detectable=false
-Ecoli-WGS-AMR-Profiling/results/multiqc/*.html linguist-detectable=false
-Ecoli-WGS-AMR-Profiling/results/quast/*.html linguist-detectable=false
+Ecoli-WGS-AMR-Profiling/results/fastp/*.html linguist-generated=true
+Ecoli-WGS-AMR-Profiling/results/multiqc/*.html linguist-generated=true
+Ecoli-WGS-AMR-Profiling/results/quast/*.html linguist-generated=true
