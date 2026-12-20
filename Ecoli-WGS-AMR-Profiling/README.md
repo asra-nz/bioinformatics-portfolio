@@ -1,29 +1,11 @@
-🧬 Genomic Characterization and Antimicrobial Resistance Profiling of Six Pakistani E. coli Isolates
+ 🧬 Genomic Characterization and Antimicrobial Resistance Profiling of Six Pakistani E. coli Isolates
 
-<p align="center">
-  <img src="https://img.shields.io/badge/BIOINFORMATICS-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ANTIMICROBIAL_RESISTANCE-DC2626?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/WHOLE_GENOME_SEQUENCING-0D9488?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ESCHERICHIA_COLI-7C3AED?style=for-the-badge" />
-</p>
+<p align="center">   <img src="https://img.shields.io/badge/BIOINFORMATICS-2563EB?style=for-the-badge" />   <img src="https://img.shields.io/badge/ANTIMICROBIAL_RESISTANCE-DC2626?style=for-the-badge" />   <img src="https://img.shields.io/badge/WHOLE_GENOME_SEQUENCING-0D9488?style=for-the-badge" />   <img src="https://img.shields.io/badge/ESCHERICHIA_COLI-7C3AED?style=for-the-badge" /> </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.13.18-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/fastp-1.4.0-4C8CBF?style=flat-square" />
-  <img src="https://img.shields.io/badge/MultiQC-1.35-6A5ACD?style=flat-square" />
-  <img src="https://img.shields.io/badge/MEGAHIT-1.2.9-00897B?style=flat-square" />
-  <img src="https://img.shields.io/badge/QUAST-5.3.0-43A047?style=flat-square" />
-  <img src="https://img.shields.io/badge/MLST-2.35.0-795548?style=flat-square" />
-  <img src="https://img.shields.io/badge/AMRFinderPlus-4.2.7-C62828?style=flat-square" />
-</p>
+<p align="center">   <img src="https://img.shields.io/badge/Python-3.13.18-3776AB?style=flat-square&logo=python&logoColor=white" />   <img src="https://img.shields.io/badge/fastp-1.4.0-4C8CBF?style=flat-square" />   <img src="https://img.shields.io/badge/MultiQC-1.35-6A5ACD?style=flat-square" />   <img src="https://img.shields.io/badge/MEGAHIT-1.2.9-00897B?style=flat-square" />   <img src="https://img.shields.io/badge/QUAST-5.3.0-43A047?style=flat-square" />   <img src="https://img.shields.io/badge/MLST-2.35.0-795548?style=flat-square" />   <img src="https://img.shields.io/badge/AMRFinderPlus-4.2.7-C62828?style=flat-square" /> </p>
 
-<p align="center">
-  <a href="https://github.com/asra-nz/bioinformatics-portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Data-NCBI_Public_Datasets-2E7D32?style=flat-square" />
-  <img src="https://img.shields.io/badge/Study-Exploratory_Analysis-0891B2?style=flat-square" />
-</p>
+<p align="center">   <a href="https://github.com/asra-nz/bioinformatics-portfolio">     <img src="https://img.shields.io/badge/Portfolio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />   </a>   <img src="https://img.shields.io/badge/Data-NCBI_Public_Datasets-2E7D32?style=flat-square" />   <img src="https://img.shields.io/badge/Study-Exploratory_Analysis-0891B2?style=flat-square" /> </p>
+
 
 🔬 Project Overview
 
@@ -35,55 +17,22 @@ Research question: How are resistance-associated genes and mutations distributed
 
 Study scope: This exploratory analysis includes six selected isolates and does not estimate AMR prevalence across Pakistan.
 
+
 📌 Project at a Glance
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ISOLATES-6-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/GENOME_ASSEMBLIES-6-0D9488?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SEQUENCE_TYPES-5-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AST_ANTIBIOTICS-14-DC2626?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AMR_DETECTIONS-79-F59E0B?style=for-the-badge" />
-</p>
+<p align="center">   <img src="https://img.shields.io/badge/ISOLATES-6-2563EB?style=for-the-badge" />   <img src="https://img.shields.io/badge/GENOME_ASSEMBLIES-6-0D9488?style=for-the-badge" />   <img src="https://img.shields.io/badge/SEQUENCE_TYPES-5-7C3AED?style=for-the-badge" />   <img src="https://img.shields.io/badge/AST_ANTIBIOTICS-14-DC2626?style=for-the-badge" />   <img src="https://img.shields.io/badge/AMR_DETECTIONS-79-F59E0B?style=for-the-badge" /> </p>
 
-Project component
-
-Summary
-
-Organism
-
-Escherichia coli
-
-Geographic focus
-
-Pakistan
-
-Dataset
-
-Publicly available sequencing and AST records
-
-Selected isolates
-
-6
-
-Sequencing approach
-
-Whole-genome sequencing
-
-Sequence typing
-
-Achtman MLST
-
-AMR identification
-
-AMRFinderPlus
-
-Phenotypic data
-
-Reported AST results
-
-Analysis type
-
-Exploratory genomic and genotype–phenotype assessment
+| Project component | Summary |
+|---|---|
+| Organism | *Escherichia coli* |
+| Geographic focus | Pakistan |
+| Dataset | Publicly available sequencing and AST records |
+| Selected isolates | 6 |
+| Sequencing approach | Whole-genome sequencing |
+| Sequence typing | Achtman MLST |
+| AMR identification | AMRFinderPlus |
+| Phenotypic data | Reported AST results |
+| Analysis type | Exploratory genomic and genotype–phenotype assessment |
 
 🎯 Key Findings
 
