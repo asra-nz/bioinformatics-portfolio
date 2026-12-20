@@ -560,4 +560,8 @@ This repository is an independent reanalysis of six publicly available isolates.
 
 **Bioinformatics portfolio project**
 
+<p align="center">   <a href="https://github.com/asra-nz">     <img src="https://img.shields.io/badge/GitHub-asra--nz-181717?style=for-the-badge&logo=github&logoColor=white" />   </a>   <a href="https://github.com/asra-nz/bioinformatics-portfolio">     <img src="https://img.shields.io/badge/Portfolio-Bioinformatics-2563EB?style=for-the-badge&logo=github&logoColor=white" />   </a> </p>
+
+Research Interests
+
 <p align="center">   <img src="https://img.shields.io/badge/Microbial_Genomics-0D9488?style=flat-square" />   <img src="https://img.shields.io/badge/Antimicrobial_Resistance-DC2626?style=flat-square" />   <img src="https://img.shields.io/badge/Whole_Genome_Sequencing-2563EB?style=flat-square" />   <img src="https://img.shields.io/badge/Computational_Biology-7C3AED?style=flat-square" />   <img src="https://img.shields.io/badge/NGS_Analysis-0891B2?style=flat-square" /> </p>
