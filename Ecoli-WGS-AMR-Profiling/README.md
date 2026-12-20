@@ -1,6 +1,6 @@
-# 🧬 Whole-Genome Sequencing and Antimicrobial Resistance Profiling of *Escherichia coli*
+# 🧬 Genomic Characterization and Antimicrobial Resistance Profiling of Six Pakistani *Escherichia coli* Isolates
 
-### Comparative genomic analysis of six publicly available Pakistani *E. coli* isolates
+### A comparative whole-genome sequencing analysis of publicly available Pakistani *E. coli* isolates
 
 ---
 
@@ -28,6 +28,7 @@ The primary objective was to investigate the distribution of resistance-associat
 8. [Tools and Technologies](#-tools-and-technologies)
 9. [Reproducibility](#-reproducibility)
 10. [Limitations](#-limitations)
+11. [Data Sources and Acknowledgements](#-data-sources-and-acknowledgements)
 
 ---
 
@@ -35,26 +36,30 @@ The primary objective was to investigate the distribution of resistance-associat
 
 | Analysis | Result |
 |:---|---:|
-| Initial Pakistani candidate isolates | 54 |
-| Selected *E. coli* isolates | 6 |
+| Sequencing runs in the broader project dataset | 624 |
+| Unique BioSamples in the broader project dataset | 624 |
+| Initial Pakistani *E. coli* candidate isolates | 54 |
+| *E. coli* runs passing coverage and file-size screening | 136 of 137 |
+| Isolates selected for comparative analysis | 6 |
 | Read pairs analyzed per isolate | 600,000 |
 | Genome assemblies assessed | 6 |
-| MLST assignments | 6 |
+| Perfect Achtman MLST assignments | 6 |
 | Distinct Achtman sequence types | 5 |
 | AMRFinderPlus findings | 84 |
 | AMR-associated detections | 79 |
 | Distinct AMR-associated genes/mutations | 35 |
 | Biocide-associated findings | 5 |
-| Antibiotics in the comparison panel | 14 |
+| Antibiotics in the AST comparison panel | 14 |
 
 ### Key observations
 
-- Six isolates received six perfect Achtman MLST assignments, representing five distinct sequence types.
-- Two isolates, Ec-1010-PK and Ec-1013-PK, belonged to ST167.
+- All six isolates received perfect Achtman MLST assignments, representing five distinct sequence types.
+- Ec-1010-PK and Ec-1013-PK both belonged to ST167.
 - AMRFinderPlus identified 79 AMR-associated detections representing 35 distinct genes and mutations.
 - Ec-1010-PK and Ec-1013-PK carried identical sets of 22 AMR-associated determinants.
 - Genomic findings and reported AST phenotypes showed both concordant and discordant examples.
-- Selected discordant findings were further examined using available MIC values and sequence-match information.
+- Ec-1067-PK carried *bla*CTX-M-15 despite reported susceptibility to ceftazidime and cefepime.
+- Selected discordant findings were reviewed using available MIC values and sequence-match information.
 
 ---
 
@@ -64,20 +69,25 @@ The project was designed to:
 
 1. Retrieve and organize publicly available *E. coli* sequencing and BioSample metadata.
 2. Identify Pakistani isolates with available antimicrobial susceptibility information.
-3. Perform read quality assessment and genome assembly.
-4. Evaluate assembly characteristics using QUAST.
+3. Perform sequencing-read quality assessment and trimming.
+4. Generate draft genome assemblies and evaluate their characteristics using QUAST.
 5. Assign sequence types using MLST.
 6. Identify acquired AMR genes and known resistance-associated mutations using AMRFinderPlus.
 7. Compare genomic findings with reported AST phenotypes.
-8. Generate reproducible tables and visual summaries.
+8. Investigate selected genotype–phenotype discrepancies using available MIC and sequence-match information.
+9. Generate reproducible tables and visual summaries.
 
 ---
 
 ## 🧫 Dataset and Isolate Selection
 
-The initial dataset contained **54 Pakistani *E. coli* candidate isolates** with AST information.
+The broader sequencing dataset associated with the source project contained **624 sequencing runs representing 624 unique BioSamples**.
 
-Public sequencing records and BioSample metadata were processed to identify suitable isolates for comparative analysis. Six isolates were selected for the final study.
+From the available records, Pakistani *E. coli* candidates were identified using geographic metadata and antimicrobial susceptibility information.
+
+The initial candidate dataset contained **54 Pakistani *E. coli* isolates with AST information**. A separate sequencing-read coverage and file-size screening evaluated 137 *E. coli* runs, of which 136 passed the screening criteria.
+
+Six isolates were selected for the final comparative analysis based on the availability of suitable sequencing data and corresponding susceptibility information.
 
 ### Selected isolates
 
@@ -90,7 +100,18 @@ Public sequencing records and BioSample metadata were processed to identify suit
 | Ec-1065-PK | SRR35795460 | SAMN51434470 | 10 |
 | Ec-1067-PK | SRR35795458 | SAMN51434472 | 773 |
 
-A subset of **600,000 read pairs per isolate** was used in the analysis.
+A subset of **600,000 paired-end read pairs per isolate** was used in the analysis.
+
+### Sample metadata
+
+The selected BioSample records contained the following collection information:
+
+- **Submitting collection institution:** NIBGE, Faisalabad, Pakistan
+- **Collection date:** 2022-12-31
+- **Isolation source:** Hospital
+- **Source type:** Human
+
+The source study and public database records were used to identify and retrieve the sequencing and susceptibility information.
 
 ---
 
@@ -101,43 +122,49 @@ The analysis followed a sequence of data retrieval, read processing, genomic cha
 ### Workflow overview
 
 ```text
-Public NCBI datasets
-        │
-        ▼
-Candidate metadata retrieval
-        │
-        ▼
-Selection of six Pakistani isolates
-        │
-        ▼
-FASTQ read retrieval
-        │
-        ▼
-Read quality assessment and trimming
-             (fastp)
-        │
-        ▼
-Quality-control report aggregation
-             (MultiQC)
-        │
-        ▼
-Genome assembly
-             (MEGAHIT)
-        │
-        ▼
-Assembly quality assessment
-             (QUAST)
-        │
-        ├─────────────────────┐
-        ▼                     ▼
-      MLST              AMR detection
-                         (AMRFinderPlus)
-        │                     │
-        └──────────┬──────────┘
-                   ▼
-       Genomic and AST comparison
-                   │
-                   ▼
+Public NCBI sequencing and sample records
+                  │
+                  ▼
+       Candidate metadata retrieval
+                  │
+                  ▼
+      Identification of Pakistani isolates
+                  │
+                  ▼
+       Selection of six E. coli isolates
+                  │
+                  ▼
+          FASTQ read retrieval
+                  │
+                  ▼
+     Read quality assessment and trimming
+                 (fastp)
+                  │
+                  ▼
+      Quality-control report aggregation
+                (MultiQC)
+                  │
+                  ▼
+             Genome assembly
+               (MEGAHIT)
+                  │
+                  ▼
+       Assembly quality assessment
+                (QUAST)
+                  │
+          ┌───────┴────────┐
+          ▼                ▼
+         MLST         AMR detection
+                       (AMRFinderPlus)
+          │                │
+          └───────┬────────┘
+                  ▼
+      Genomic and AST comparison
+                  │
+                  ▼
+       MIC and discordance review
+                  │
+                  ▼
        Tables, figures and interpretation
 ```
 
@@ -145,16 +172,18 @@ Assembly quality assessment
 
 BioSample XML records and sequencing run metadata were retrieved and processed.
 
-Candidate records were filtered using country and AST availability information. Selected sequencing runs were linked to their corresponding BioSample accessions.
+Candidate records were filtered using geographic information and AST availability. Selected sequencing runs were linked to their corresponding BioSample accessions.
 
-### 2. Read processing and quality control
+### 2. Read retrieval and quality control
 
-Sequencing reads were retrieved and processed using the project workflow.
+Sequencing reads were retrieved from the NCBI Sequence Read Archive (SRA).
+
+A subset of 600,000 paired-end read pairs was selected for each isolate. Read integrity and pairing were checked during processing.
 
 The following tools were used:
 
 - **fastp:** sequencing-read quality assessment, filtering, and trimming.
-- **MultiQC:** aggregation and summarization of quality-control reports generated during read processing.
+- **MultiQC:** aggregation and summarization of quality-control reports.
 
 fastp generated HTML and JSON reports, which were subsequently summarized using MultiQC.
 
@@ -163,6 +192,8 @@ fastp generated HTML and JSON reports, which were subsequently summarized using 
 Genome assemblies were generated using **MEGAHIT**.
 
 The processed sequencing reads were assembled into contigs for each isolate. The resulting draft assemblies were used for downstream genomic characterization.
+
+Shovill and SKESA were explored during workflow development but could not be used successfully within the available computational memory. MEGAHIT was therefore used for the final assemblies.
 
 ### 4. Assembly quality assessment
 
@@ -187,6 +218,8 @@ All six isolates received perfect scheme matches.
 
 **AMRFinderPlus** was used to identify acquired antimicrobial resistance genes and known resistance-associated mutations.
 
+The analysis used:
+
 | Component | Version |
 |:---|:---|
 | AMRFinderPlus | 4.2.7 |
@@ -196,7 +229,7 @@ Individual isolate findings were consolidated into a master dataset and processe
 
 - AMR findings master table
 - AMR presence/absence matrix
-- Biologically classified findings
+- Classified AMR findings
 - Annotated AMR elements table
 
 ### 7. Genotype–phenotype comparison
@@ -208,6 +241,12 @@ Genomic findings were compared with reported AST results for a 14-antibiotic pan
 A manually curated mapping of selected genomic determinants to relevant antibiotic classes was used to organize the comparison.
 
 This mapping was descriptive and was not designed or validated as a predictive resistance model.
+
+### 8. MIC and discordant-evidence review
+
+Selected MIC values and AMRFinderPlus hit-quality information were reviewed to investigate examples where genomic findings and AST phenotypes did not align straightforwardly.
+
+This additional review was used to document selected discrepancies rather than to establish their underlying biological mechanisms.
 
 ---
 
@@ -226,7 +265,9 @@ This mapping was descriptive and was not designed or validated as a predictive r
 
 Ec-1065-PK had the highest N50 and the lowest contig count among the six assemblies. These metrics describe assembly contiguity but do not independently establish assembly accuracy or completeness.
 
-Full isolate characteristics are provided in `results/tables/Table1_Isolate_Characteristics.csv`.
+Full isolate characteristics are provided in:
+
+`results/tables/Table1_Isolate_Characteristics.csv`
 
 ### 2. MLST results
 
@@ -288,10 +329,9 @@ Ec-1010-PK and Ec-1013-PK carried an identical set of 22 AMR-associated determin
 - `ble` is associated with bleomycin resistance, not the conventional antibiotics in the AST panel.
 - The potential effects of `acrR_V29YfsTer44`, `ompF_Q88Ter`, `cirA_S90YfsTer15`, `ftsI_N337NYRIN`, `mrdA_K572N`, and `cyaA_S352T` require cautious interpretation.
 - The presence of a resistance-associated gene or mutation does not independently establish a resistance phenotype.
+- Some detected determinants are associated with antibiotic classes outside the 14-antibiotic AST panel and therefore could not be evaluated against the reported phenotypes.
 
-**Annotation provenance:** The `Functional_Category` and `Proposed_Mechanism` columns in Table 2 are general-knowledge, literature-based annotations added by the project's Python script. They are not direct AMRFinderPlus output fields.
-
-Some detected determinants are associated with antibiotic classes outside the 14-antibiotic AST panel and therefore could not be evaluated against the reported phenotypes.
+**Annotation provenance:** The `Functional_Category` and `Proposed_Mechanism` columns in Table 2 are literature-informed annotations added during post-processing. They are not direct AMRFinderPlus output fields.
 
 ### 4. Antimicrobial susceptibility results
 
@@ -331,7 +371,9 @@ Selected MIC values and AMRFinderPlus hit-quality information were reviewed to i
 | Ec-1010-PK | Meropenem | Intermediate | 8 |
 | Ec-1013-PK | Meropenem | Resistant | >16 |
 
-Selected genomic hits, including blaCTX-M-15, blaNDM-5, sul2, and dfrA7, showed high reported sequence coverage and identity.
+Selected genomic hits, including *bla*CTX-M-15, *bla*NDM-5, *sul2*, and *dfrA7*, showed high reported sequence coverage and identity.
+
+**Notable observation — Ec-1067-PK:** This isolate carried *bla*CTX-M-15 despite showing susceptibility to ceftazidime and cefepime in the available AST data. It was resistant to ceftriaxone. This genotype–phenotype discrepancy was identified and documented, but its underlying mechanism was not determined.
 
 High sequence identity and coverage support a sequence match, but do not demonstrate gene expression, functionality, or clinical resistance. MIC interpretation also depends on the applicable testing and breakpoint standards.
 
@@ -420,25 +462,30 @@ Ecoli-WGS-AMR-Profiling/
 
 Raw sequencing files, processed FASTQ files, genome assemblies, and execution logs are excluded from Git.
 
+### Additional script notes
+
+- `08_table2_amr_elements.py` is an auxiliary script designed to generate an annotated Table 2 from `results/amr_findings_classified.tsv`. It is not identified as the source of the reported Table 2 in this analysis.
+- `09_check_mismatches.py` performs selected MIC and AMRFinderPlus hit-quality checks and prints the results to the terminal. It does not generate `results/discordant_evidence_review.tsv`.
+
 ---
 
 ## 🛠 Tools and Technologies
 
-| Tool | Application |
-|:---|:---|
-| Linux / Ubuntu | Computational environment |
-| Conda | Environment and package management |
-| SRA Toolkit | Public sequencing data retrieval |
-| fastp | Read quality assessment and trimming |
-| MultiQC | Quality-control report aggregation |
-| MEGAHIT | Genome assembly |
-| QUAST | Assembly quality assessment |
-| MLST | Sequence type assignment |
-| AMRFinderPlus | AMR gene and mutation identification |
-| Python | Data processing and analysis |
-| pandas | Tabular data processing |
-| Matplotlib / Seaborn | Data visualization |
-| Git / GitHub | Version control and project sharing |
+| Tool | Version | Application |
+|:---|:---|:---|
+| Linux / Ubuntu | — | Computational environment |
+| Conda | — | Environment and package management |
+| fastp | 1.4.0 | Read quality assessment and trimming |
+| MultiQC | 1.35 | Quality-control report aggregation |
+| MEGAHIT | 1.2.9 | Genome assembly |
+| QUAST | 5.3.0 | Assembly quality assessment |
+| MLST | 2.35.0 | Sequence type assignment |
+| AMRFinderPlus | 4.2.7 | AMR gene and mutation identification |
+| AMRFinderPlus database | 2026-10-29.1 | AMR reference database |
+| Python | — | Data processing and analysis |
+| pandas | — | Tabular data processing |
+| Matplotlib / Seaborn | — | Data visualization |
+| Git / GitHub | — | Version control and project sharing |
 
 ---
 
@@ -452,28 +499,50 @@ Raw sequencing files and assembled genomes are not included. The SRA and BioSamp
 
 AMRFinderPlus version and database information are documented in the methods section.
 
+The final genome assemblies were generated using MEGAHIT because Shovill and SKESA could not be run successfully within the available computational memory.
+
+The repository's scripts and result files document the major stages of the analysis. Some intermediate files and raw inputs are excluded to keep the repository manageable.
+
 ---
 
 ## ⚠️ Limitations
 
 1. The final analysis includes only six isolates and cannot represent the wider population of Pakistani *E. coli*.
-2. Draft genome assemblies may not resolve all genomic regions, plasmids, or mobile genetic elements.
-3. AMRFinderPlus identifies curated resistance-associated genes and mutations, but detection alone does not establish expression or phenotypic resistance.
-4. Functional mechanism descriptions in Table 2 are literature-based annotations added during post-processing.
-5. The genotype–phenotype comparison uses a manually curated mapping and is not a validated predictive model.
-6. Some detected genes are associated with antibiotic classes not included in the AST panel.
-7. Selected discordant findings were reviewed using available MIC and sequence-match information, but further experimental and genomic analysis would be needed to establish their causes.
-8. Shared MLST types and AMR profiles do not independently establish transmission or direct epidemiological relationships.
+2. The candidate dataset was derived from publicly available records and is subject to the selection and sampling characteristics of the original study.
+3. Draft genome assemblies may not resolve all genomic regions, plasmids, or mobile genetic elements.
+4. AMRFinderPlus identifies curated resistance-associated genes and mutations, but detection alone does not establish expression or phenotypic resistance.
+5. Functional mechanism descriptions in Table 2 are literature-informed annotations added during post-processing.
+6. The genotype–phenotype comparison uses a manually curated mapping and is not a validated predictive model.
+7. Some detected genes are associated with antibiotic classes not included in the AST panel.
+8. Selected discordant findings were reviewed using available MIC and sequence-match information, but further experimental and genomic analysis would be needed to establish their causes.
+9. Shared MLST types and AMR profiles do not independently establish transmission or direct epidemiological relationships.
+10. The source dataset and its selection criteria should be considered when interpreting the observed resistance patterns.
 
 ---
 
-## 📚 Data Sources
+## 📚 Data Sources and Acknowledgements
+
+### Public databases
 
 - [NCBI Sequence Read Archive (SRA)](https://www.ncbi.nlm.nih.gov/sra)
 - [NCBI BioSample](https://www.ncbi.nlm.nih.gov/biosample)
 - [NCBI AMRFinderPlus](https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/)
 
-The project uses publicly available sequencing and sample metadata. Credit belongs to the original data submitters and the repositories that make these records accessible.
+### Source study
+
+Da Silva Duarte T, et al. **Mapping the resistance landscape: A large-scale study of polymyxin-resistant pathogens circulating in low- and middle-income countries.** Research Square, 2026.
+
+[https://doi.org/10.21203/rs.3.rs-10465197/v1](https://doi.org/10.21203/rs.3.rs-10465197/v1)
+
+This source is a preprint and should not be treated as a peer-reviewed publication.
+
+The source study describes sequencing data deposited under BioProject **PRJNA1322038** and reports antimicrobial susceptibility testing using VITEK2. The selected Pakistani isolates have BioSample collection metadata identifying NIBGE, Faisalabad, Pakistan.
+
+The source study describes sequencing performed at the Australian Genome Research Facility (AGRF), while the BioSample records contain University of Queensland sequencing-submission metadata. These are different metadata descriptions; this repository does not independently resolve that distinction.
+
+The original study used an earlier AMRFinderPlus version and database. This repository represents an independent reanalysis using AMRFinderPlus 4.2.7 and database 2026-10-29.1. Differences in software and database versions may result in differences in reported findings.
+
+This repository is an independent reanalysis of six publicly available isolates. The original sequencing and susceptibility data are credited to the submitting investigators and the source study.
 
 ---
 
