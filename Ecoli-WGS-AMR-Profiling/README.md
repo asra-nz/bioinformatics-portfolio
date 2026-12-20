@@ -469,12 +469,11 @@ Raw sequencing files, processed FASTQ files, genome assemblies, and execution lo
 
 ---
 
-## 🛠 Tools and Technologies
-
-| Tool | Version | Application |
+| Tool / Software | Version | Application |
 |:---|:---|:---|
-| Linux / Ubuntu | — | Computational environment |
-| Conda | — | Environment and package management |
+| Ubuntu | 24.04.4 | Operating system |
+| Conda | 26.9.4 | Environment and package management |
+| Python | 3.13.18 | Data processing and analysis |
 | fastp | 1.4.0 | Read quality assessment and trimming |
 | MultiQC | 1.35 | Quality-control report aggregation |
 | MEGAHIT | 1.2.9 | Genome assembly |
@@ -482,11 +481,11 @@ Raw sequencing files, processed FASTQ files, genome assemblies, and execution lo
 | MLST | 2.35.0 | Sequence type assignment |
 | AMRFinderPlus | 4.2.7 | AMR gene and mutation identification |
 | AMRFinderPlus database | 2026-10-29.1 | AMR reference database |
-| Python | — | Data processing and analysis |
-| pandas | — | Tabular data processing |
-| Matplotlib / Seaborn | — | Data visualization |
-| Git / GitHub | — | Version control and project sharing |
-
+| pandas | 3.1.1 | Tabular data processing |
+| Matplotlib | 3.11.2 | Data visualization |
+| Seaborn | 0.13.2 | Statistical data visualization |
+| Git | 2.43.0 | Version control |
+| GitHub | — | Repository hosting and project sharing |
 ---
 
 ## 🔁 Reproducibility
