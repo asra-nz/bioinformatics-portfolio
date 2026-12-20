@@ -1,6 +1,15 @@
 # 🧬 Genomic Characterization and Antimicrobial Resistance Profiling of Six Pakistani *Escherichia coli* Isolates
 
-###Short-read assembly, MLST, AMRFinderPlus and genotype–phenotype comparison using public NCBI data.
+![Python](https://img.shields.io/badge/Python-3.13.18-blue?logo=python&logoColor=white)
+![fastp](https://img.shields.io/badge/fastp-1.4.0-blue)
+![MultiQC](https://img.shields.io/badge/MultiQC-1.35-blue)
+![MEGAHIT](https://img.shields.io/badge/MEGAHIT-1.2.9-blue)
+![QUAST](https://img.shields.io/badge/QUAST-5.3.0-blue)
+![MLST](https://img.shields.io/badge/MLST-2.35.0-blue)
+![AMRFinderPlus](https://img.shields.io/badge/AMRFinderPlus-4.2.7-blue)
+![NCBI](https://img.shields.io/badge/NCBI-Public%20Data-green)
+![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white)
+
 ---
 
 ## 📌 Project Overview
