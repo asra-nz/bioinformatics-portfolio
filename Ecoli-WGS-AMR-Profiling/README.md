@@ -1,7 +1,6 @@
 # 🧬 Genomic Characterization and Antimicrobial Resistance Profiling of Six Pakistani *Escherichia coli* Isolates
 
-### A comparative whole-genome sequencing analysis of publicly available Pakistani *E. coli* isolates
-
+###Short-read assembly, MLST, AMRFinderPlus and genotype–phenotype comparison using public NCBI data.
 ---
 
 ## 📌 Project Overview
